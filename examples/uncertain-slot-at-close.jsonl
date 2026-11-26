@@ -1,0 +1,10 @@
+{"at":0,"kind":"plan","record":{"trial":"t","stratum":"first","sequences":{"X":2,"Y":2},"tie":["X","Y"],"sites":["east","west"]}}
+{"at":1,"kind":"arrive","record":{"trial":"t","stratum":"first","site":"east","participant":"p1","request":"a"}}
+{"at":2,"kind":"arrive","record":{"trial":"t","stratum":"first","site":"west","participant":"p2","request":"b"}}
+{"at":3,"kind":"return_slot","record":{"trial":"t","assignment":1,"state":"unknown"}}
+{"at":4,"kind":"show","record":{"trial":"t","assignment":2}}
+{"at":5,"kind":"end","record":{"trial":"t","stratum":"first"}}
+{"at":6,"kind":"reveal","record":{"trial":"t","stratum":"first"}}
+{"at":7,"kind":"restart","record":{}}
+{"at":8,"kind":"show","record":{"trial":"t","assignment":1}}
+{"at":9,"kind":"reveal","record":{"trial":"t","stratum":"first"}}
